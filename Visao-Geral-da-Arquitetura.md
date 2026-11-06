@@ -5,32 +5,32 @@ Como as peças do Aula USP se encaixam: os dois modos de execução, a fronteira
 ```mermaid
 flowchart LR
   subgraph Autor
-    A[index.html<br/>sections + metas]
-    R[roteiro.md]
+    A["index.html<br/>sections + metas"]
+    R["roteiro.md"]
   end
   subgraph Navegador["Lado do navegador (sem node:)"]
-    M[montar/]
-    MO[motor/]
-    C[componentes/]
-    V[validador/]
-    AV[avaliador/]
+    M["montar/"]
+    MO["motor/"]
+    C["componentes/"]
+    V["validador/"]
+    AV["avaliador/"]
   end
   subgraph Dados
-    CT[contrato/contrato.json]
-    TK[tokens/aula-usp.tokens.json]
-    RB[avaliador/rubrica.json]
+    CT["contrato/contrato.json"]
+    TK["tokens/aula-usp.tokens.json"]
+    RB["avaliador/rubrica.json"]
   end
   subgraph Node["Lado do Node"]
-    CLI[bin/aula-usp.mjs]
-    B[build/]
+    CLI["bin/aula-usp.mjs"]
+    B["build/"]
   end
   subgraph Saidas["Saídas"]
-    D[dist/ runtime<br/>14 arquivos]
+    D["dist/ runtime<br/>14 arquivos"]
     HTML["&lt;pasta&gt;/dist/&lt;slug&gt;.html"]
     PDF["&lt;pasta&gt;/dist/&lt;slug&gt;.pdf"]
-    P[pacotes/]
+    P["pacotes/"]
   end
-  CDN[(jsDelivr<br/>aula-usp@versão)]
+  CDN[("jsDelivr<br/>aula-usp@versão")]
   R -->|aula-usp roteiro| A
   A -->|tag do runtime| CDN --> M
   CT --> V
